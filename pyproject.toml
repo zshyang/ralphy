@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ralphy"
+version = "0.1.0"
+description = "CLI orchestrator for autonomous multi-agent workflows, built on the Ralph pattern"
+requires-python = ">=3.11"
+dependencies = [
+    "click>=8.0",
+    "PyYAML>=6.0",
+]
+
+[project.scripts]
+ralphy = "ralphy.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
